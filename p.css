@@ -1,0 +1,77 @@
+*{
+    margin:0;
+    padding: 0;
+}
+
+body{
+    background-image: url("loginimage.jpg");
+    background-size: 100vw 100vh;
+}
+
+.login{
+    width: 500px;
+    height: 400px;
+    background-color: rgba(240, 248, 255, 0.329);
+    margin: auto;
+    margin-top: 120px;
+    backdrop-filter: blur(4px);
+    border-radius: 20px;
+    box-shadow: 0px 0px 25px black;
+}
+
+.login h3{
+    text-align: center;
+    position: relative;
+    top: 40px;
+    color: rgb(255, 255, 255);
+    font-size: 25px;
+}
+
+
+.log{
+    position: relative;
+    top: 117px;
+    left: 17px;
+}
+
+.log  h4{
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+   
+}
+.log input{
+    padding-right: 220px;
+    border-radius: 5px;
+    background: none;
+    margin-bottom: 8px;
+     height: 0px;
+     cursor: pointer;
+}
+
+.log input:hover{
+    height: 20px;
+    transition: height 0.3s;
+}
+.log p{
+    color: rgba(240, 240, 200, 0.467);
+    font-size: 20px;
+    cursor: pointer;
+}
+.log p:hover{
+    color: rgb(248, 254, 254);
+}
+
+.log button{
+ margin-top: 20px ;
+ padding: 5px 20px;
+ font-size: 15px;
+ background: none;
+ border-radius: 8px;
+  color: rgb(248, 254, 254);
+}
+
+.log button:hover{
+    background-color: green;
+    transition: background-color 1s;
+    cursor: pointer;
+}
